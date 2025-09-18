@@ -1,0 +1,33 @@
+[ {
+  "accountNo" : 10001,
+  "custName" : "Shobha N",
+  "balance" : 12000.0,
+  "type" : "current",
+  "transactionHistory" : [ "Deposit:+1000.0", "Withdraw:-100.0", "100.0 transferred from 10001 to 10002", "Withdraw:-1000.0" ],
+  "message" : "current Account created successfully!",
+  "rateOrLimit" : 250000.0
+}, {
+  "accountNo" : 10002,
+  "custName" : "Devaraj B V",
+  "balance" : 14523.0,
+  "type" : "savings",
+  "transactionHistory" : [ "100.0 received from 10001 to 10002", "Withdraw:-2000.0", "Withdraw:-2000.0", "Interest applied: 423.0" ],
+  "message" : "savings Account created successfully!",
+  "rateOrLimit" : 3.0
+}, {
+  "accountNo" : 10003,
+  "custName" : "Karthik Gowda D",
+  "balance" : 103000.0,
+  "type" : "savings",
+  "transactionHistory" : [ "Interest applied: 3000.0" ],
+  "message" : "savings Account created successfully!",
+  "rateOrLimit" : 3.0
+}, {
+  "accountNo" : 10004,
+  "custName" : "Karthik Gowda D",
+  "balance" : 103000.0,
+  "type" : "savings",
+  "transactionHistory" : [ "Interest applied: 3000.0" ],
+  "message" : "savings Account created successfully!",
+  "rateOrLimit" : 3.0
+} ]
